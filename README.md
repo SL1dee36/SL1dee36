@@ -1,53 +1,63 @@
-<div id="header" align="center">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGVpMTcyOXY2djBhOHR2ZHJwODBtdHdoajQ1MjIzc3Z6anB0cmk2diZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/gjrYDwbjnK8x36xZIO/giphy.gif" width="256"/><div id="badges">
-    
+<div align="center">
+
+# Hey, I'm Artem (`SL1dee36`) 👋
+
+**Kernel & Cyber Security Engineer @ Astra Linux**  
+Focused on **OSDev (x86_64, C, Assembly)**, **Systems Programming**, **Security**, and **Developer Tooling**.
+
+<p>
   <a href="https://t.me/sl1dee36">
-    <img src="https://img.shields.io/badge/Telegram-blue?logo=Telegram&logoColor=white&style=for-the-badge" alt="Telegram Badge"/>
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
   <a href="https://www.youtube.com/channel/UCW2Rwdgl_yvV86GQa3S0Dxw">
-    <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
   <a href="https://discord.gg/Z4zaUJS9AD">
-    <img src="https://img.shields.io/badge/Discord-blue?logo=Discord&logoColor=white&style=for-the-badge" alt="Discord Badge"/>
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
   </a>
-  </div>
+  <a href="https://git.nazlab.tech">
+    <img src="https://img.shields.io/badge/Git-git.nazlab.tech-1f6feb?style=for-the-badge&logo=git&logoColor=white" alt="Self-hosted Git"/>
+  </a>
+</p>
 
-  <img src="https://komarev.com/ghpvc/?username=SL1dee36&style=for-the-badge&color=brightgreen" alt="1"/>
+<img src="https://komarev.com/ghpvc/?username=SL1dee36&style=for-the-badge&color=1f6feb" alt="Profile views"/>
 
-  
-  <div>
-  <p>
-    
-  [![GitHub Streak](https://streak-stats.demolab.com?user=sl1dee36&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
-  
-  </div>
-  
-  [![C#](https://img.shields.io/badge/C%23-02303A?style=for-the-badge&logo=csharp&logoColor=white)](https://www.csharp-lang.org/)
-  [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-  [![Java](https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=java&logoColor=white)](https://www.java.com/)
-  [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-  [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-  [![Kotlin](https://img.shields.io/badge/Kotlin-0095B6?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-
-  <!--<div>
-    
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SL1dee36&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)  
-  </div>-->
-  
 </div>
 
+---
 
-<!--
-**SL1dee36/SL1dee36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠 Tech Stack
 
-Here are some ideas to get you started:
+**Systems & Low-Level**  
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Application & Scripting**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-02303A?style=for-the-badge&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=java&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-0095B6?style=for-the-badge&logo=kotlin&logoColor=white)
+
+---
+
+### 📦 Selected Public Projects
+
+- **[gpss-studio](https://github.com/SL1dee36/gpss-studio)** — Lightweight desktop IDE & simulation runner for GPSS/H (`Python`, `PySide6`)
+- **[klukva](https://github.com/SL1dee36/klukva)** — Compact, fast task tracker with JSON storage (`Python`)
+- **[Looma](https://github.com/SL1dee36/Looma)** — Lightweight watch-together platform for movies & YouTube (`TypeScript`)
+- **[S-Rozhdestvom-Sosed](https://github.com/SL1dee36/S-Rozhdestvom-Sosed)** — Short first-person 3D horror game in PS1/VHS retro style (`JavaScript`)
+- **[StartAllBack-License-Bypass](https://github.com/SL1dee36/StartAllBack-License-Bypass)** — Windows registry research utility (`Python`, 200+ ★)
+
+---
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=sl1dee36&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
+
+</div>
